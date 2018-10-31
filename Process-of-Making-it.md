@@ -28,7 +28,7 @@ This week, I started coding and tried creating a simple chatbot - echo chatbot t
 Here's my result:
 <INSERT>
 
-With this result, I moved on to try reading JSON from a website in attempt to show the list of promo advertisement to the user. I had a little bump here as I needed to read up on documentation on how to read the result from a website. After researching, I found out that I could get the JSON simply by using the NODE-FETCH nodeJS library. 
+With this result, I moved on to try reading JSON from a website in attempt to show the list of promo advertisement to the user. I had a little bump here as I needed to read up on documentation on how to read the result from a website. After researching, I found out that I could get the JSON simply by using the `node-fetch` node.js library. 
 
 Also, I created this repository and started pushing my codes into it.
 
