@@ -15,7 +15,7 @@ With this 1 stop solution, users no longer have to go through many different web
 
 This solution is in consideration to incorporate the concepts taught during lesson:
 * Introduction to the Digital Medium – using the relatively new digital medium, chatbot
-* Internet and Servers – my solution is reliant on internet connectivity and the cloud servers that host my codes
+* Internet and Servers – my solution is reliant on internet connectivity and the cloud servers - (Azure Cloud Solution) that host my codes. 
 * Social Media – use of instant messaging platform which is part of the social media
 * Open source and Intellectual Property – using Node JS, an open source language
 * Machine Learning and Artificial Intelligence – using cognitive services for natural language processing to let the user interact with the bot in a more human way
@@ -33,9 +33,22 @@ With this result, I moved on to try reading JSON from a website in attempt to sh
 Also, I created this repository and started pushing my codes into it.
 
 ## Week 9
-Some issue - SDK 4 has lesser documentation online. 
+After managing to get the JSON result, I proceeded to display the result in `Card View`. I spent quite a bit of time here as I am using Microsoft's Bot Builder SDK4 which was released not long ago and there was little resources online that are useful to me. 
+
+I managed to send the `card` one by one. However, I feel that it is not very intuitive as there may be many promo advertisement and sending them individually may annoy the user. Hence, I am hoping to send the `cards` in the form of a list. I read the literature online and most of the provides me the solution that I have to include the `attachmentLayout` as `carousel`. However, those solutions I have found are for Bot Builder SDK 3, which is not very much applicable to me in terms of the syntax. Using the concept, I tried a few ways and finally got it to work as intended.
+
+Result:
+<INSERT>
+
+Having, 2 more days of the week, I decided to try publish my codes onto Azure. 
+
+Now, in order to use Azure, every account has to be tied to a mode of payment. I tried to research online and realised that I could sign up for Azure Student where I can get a free $100 credit for a year without attaching any credit card. I am really thankful for this initiative by Microsoft that allowed me to explore the features in Azure for free. Here's the [documentation](link) on how to sign up for Azure Student account.
+
+Having the Azure account on hand, I begin to create the Azure web application to host my codes. 
 
 ## Week 10
+Connect to luis. train utterance. publish to FB channel. 
+
 ## Week 11
 Start on documentation
 ## Week 12
