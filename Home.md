@@ -8,10 +8,10 @@ SG Supermarket bot allow users to easily access SG Supermarket promotions throug
 ## Table of Content
 * Home
 * Documentation
- * Creation of Bot
-  * Dialog Prompt
-  * Send Card View
-  * Send Channel Specific Message
+  * Creation of Bot
+    * Dialog Prompt
+    * Send Card View
+    * Send Channel Specific Message
  * Connection to Azure
   * Web App & Bot Service
   * Connect bot to Facebook Messenger & Telegram
