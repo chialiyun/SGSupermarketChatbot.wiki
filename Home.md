@@ -14,7 +14,7 @@ SG Supermarket bot allows users to easily access SG Supermarket promotions.
   * Connection to Azure
      * Web App Service
      * Bot Channel Service
-     * Connect & Publish bot to Facebook Messenger & Telegram
+     * Connect & Publish bot to Channels
   * Natural Language Processing (NLP)
      * Creating Luis
      * Training Luis
