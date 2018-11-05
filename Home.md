@@ -6,7 +6,6 @@
 SG Supermarket bot allows users to easily access SG Supermarket promotions.
 
 ## Table of Content
-* Home
 * Documentation
   * Creation of Bot
     * Dialog Prompt
