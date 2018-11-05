@@ -13,12 +13,13 @@ SG Supermarket bot allows users to easily access SG Supermarket promotions.
     * Send Card View
     * Send Channel Specific Message
   * Connection to Azure
-    * Web App & Bot Service
+    * Web App Service
+    * Bot Channel Service
     * Connect & Publish bot to Facebook Messenger & Telegram
-  * Luis
+  * Natural Language Processing (NLP)
     * Creating Luis
     * Training Luis
-  * Read Data
+  * Process Data from Third-Party Sources
     * Read JSON for advertisement promotions
     * Scrape supermarket website for products
 * Process of Making it
