@@ -8,6 +8,7 @@ SG Supermarket bot allows users to easily access SG Supermarket promotions.
 ## Table of Content
 * Documentation
   * Creation of Bot
+     * Web Service & Bot Adapter Creation
      * Dialog Prompt
      * Send Card View
      * Send Channel Specific Message
