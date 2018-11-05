@@ -18,6 +18,6 @@ SG Supermarket bot allows users to easily access SG Supermarket promotions.
   * Train Luis
   * Read Data
     * Read JSON for advertisement promotions
-    * Scape supermarket website for products
+    * Scrape supermarket website for products
 * Process of Making it
 * Reflection
