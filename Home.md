@@ -11,17 +11,18 @@ SG Supermarket bot allows users to easily access SG Supermarket promotions.
      * Web Service & Bot Adapter Creation
      * Dialog Prompt
      * Send Card View
-     * Send Channel Specific Message
-  * Connection to Azure
-     * Web App Service
-     * Bot Channel Service
-     * Connect & Publish bot to Channels
+  * Hosting the Bot Service
+     * Azure Web App Service
+     * Azure Bot Channel Service
+     * Azure Connect & Publish bot to Channels
   * Natural Language Processing (NLP)
      * Creating Luis
      * Training Luis
   * Process Data from Third-Party Sources
      * Read JSON for advertisement promotions
      * Scrape supermarket website for products
+  * Advance Bot Framework Features
+     * Send Channel Specific Messages
 * Improvements
 * Process of Making it
 * Reflection
