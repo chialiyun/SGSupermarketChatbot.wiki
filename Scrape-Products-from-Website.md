@@ -1,6 +1,0 @@
-# NTUC
-
-# Cold Storage
-
-# Giant
-
