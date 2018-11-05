@@ -7,5 +7,6 @@
   * [2. Connection to Azure](http)
   * [3. Natural Language Processing (NLP)](http)
   * [4. Process Data from Third-Party Sources](http)
+* [Improvements](http)
 * [Process of Making it](http)
 * [Reflection](http)
