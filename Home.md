@@ -21,5 +21,6 @@ SG Supermarket bot allows users to easily access SG Supermarket promotions.
   * Process Data from Third-Party Sources
      * Read JSON for advertisement promotions
      * Scrape supermarket website for products
+* Improvements
 * Process of Making it
 * Reflection
