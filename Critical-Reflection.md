@@ -10,6 +10,9 @@ Throughout the whole semester of being introduced into this new world of "Comput
 
 
 **Analyse the affordances of digital media it uses.**
+
+***
+
 We were introduced to Janet Murray’s four main affordance in week 2 and they are: Encyclopaedic, Spatial, Procedural and Participatory. SG Supermarket chatbot has a high encyclopaedic and procedural affordance, with medium participatory and medium to low spatial affordance.
 
 Firstly, encyclopaedic affordance is defined as containing huge amount of information. SG Supermarket chatbot 	has a high encyclopaedic affordance as it provides the end user with large amount of data on the promotions available in the 5 different supermarket in Singapore. It is split into 2 main category from which the user can view the promotions by: Promotional advertisement and promotional products. Even though these data are produced during runtime by retrieving from online websites and not stored within the application itself, it nonetheless provides the user with these huge amount of resources to view. 
@@ -33,6 +36,9 @@ Without the advancement in the abilities of a computers – multi-purpose comput
 
 
 **Overcoming challenges**
+
+***
+
 Throughout the whole 6 weeks of development, I have faced a number of challenges and thankfully I managed to solve most of them.
 
 My initial idea of using Microsoft Bot Framework instead of coding the chatbot using the respective API e.g. Facebook Messenger and Telegram, was because I wanted to create a universal bot that I can publish to the different messaging platforms. However, as I work on the project, I realised the limitation of using it. It provides only the minimal structure that all the platforms share in common. Hence I have to place in additional codes to add functionalities that are specific to the respective platform. This was when I wanted to allow the user to share the promotions on the Facebook Messenger.
@@ -48,5 +54,8 @@ Not to mention, I am also new to LUIS. It was major challenge for me to understa
 Indeed, my solution here is not yet perfect. If I was given more time, I hope to be able to increase the participatory affordance by allowing user can send their location and the chatbot will return the promotions available near the user.
 
 **Conclusion**
+
+***
+
 Overall, I am glad to have been able to achieve the desired outcome for the project. The learning curve was really steep with most of the things being alien to me at the very beginning. This learning experience was exceptionally invaluable to me as I managed to create an application that is useful from scratch and this project has allowed me to show my thorough understanding of this module by applying the concepts of computational media where possible. 
 learn markdown language
