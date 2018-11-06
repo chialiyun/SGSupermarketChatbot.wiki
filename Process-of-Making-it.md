@@ -55,15 +55,21 @@ Having my web application - endpoint up and available, I proceeded to create the
 
 Next, I go into [LUIS](https://www.luis.ai/) and create my LUIS application for natural language processing of my bot. I spent some time here trying to train the various possible utterance. 
 
-Here are the [steps](dsds) to the Azure connection.
+Here are the [steps](dsds) to the Azure connection according to the `solution architecture diagram`.
 
-Connect to LUIS. Continue training the various utterance. Publish to FB channel. 
+I have also tried to create the `Facebook Messenger Chatbot` and publish the chatbot I have on Azure to `Facebook Messenger`. Here are the [steps](ttt) for it.
 
 ## Week 11
-Next, Start on documentation
+This week, I started to do some parts of my documentation. 
+
+With the connection up, I moved on to integrate LUIS into my codes where I tried to recognise the intent. It took me some time to understand the codes and make certain changes. 
+
+After I manage to identify the intent 
 crawl the websites ... 
 ## Week 12
 Fix the bugs - create channel specific functionalities
 
 ## Week 13
-It's the week. I try to finish up the documentation and ensure that my chatbot is working well.
+It's the week. I tried to finish up the documentation and ensure that my chatbot is working well in preparation for the final presentation on Friday. 
+
+Since my chatbot is finalised, I proceeded to create the video for SG Supermarket Chatbot and license the solution.
