@@ -64,8 +64,12 @@ This week, I started to do some parts of my documentation.
 
 With the connection up, I moved on to integrate LUIS into my codes where I tried to recognise the intent. It took me some time to understand the codes and make certain changes. 
 
-After I manage to identify the intent 
-crawl the websites ... 
+After I manage to identify the intent, I proceeded to the next feature in attempt to search for promotions based on the product name instead. My idea originally was to make use of Optical Character Recognition(OCR) to capture the data from the promotional advertisement images. However, it was proved to be not feasible at this stage as just by sending the whole image in, I am not able to relate the information (The price is for which product). Moreover, some does not return accurate results. Hence, in order to use OCR, there is a need to train a model to be able to identify the position of each product and its data and then send it to OCR for the translation of image to text. However, this would take up a lot of time as I am totally new to the concept of OCR and I would have to spend additional time to research on the literature online.
+
+Hence, this has led me to use another approach which is to scrape the data off the supermarket website online. Even though, I am also unfamiliar with web scraping, but it is based on simple HTML and CSS which I have understood during lecture and tutorial. 
+
+I went to research and found that I could use `cheerio` Node JS library to help me in my scraping process.
+
 ## Week 12
 Fix the bugs - create channel specific functionalities
 
