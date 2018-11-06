@@ -6,13 +6,47 @@
 
 ***
 
-Throughout the whole semester of being introduced into this new world of "Computational Media Literacy", I have gain numerous insights that is outside of my academic study. With the topics ranging from 
+Throughout the whole semester of being introduced into this new world of "Computational Media Literacy", with the topics ranging from digital medium to machine learning, I have gain numerous insights that is outside of my academic study. This module has totally changed my perspective on computers and its ability. Before this, computers to me are just my laptop and smartphone, I do not have the perception of a single purpose and multi-purpose computers. I have never considered my calculator as a computer.
+
 
 **Analyse the affordances of digital media it uses.**
+We were introduced to Janet Murray’s four main affordance in week 2 and they are: Encyclopaedic, Spatial, Procedural and Participatory. SG Supermarket chatbot has a high encyclopaedic and procedural affordance, with medium participatory and medium to low spatial affordance.
+
+Firstly, encyclopaedic affordance is defined as containing huge amount of information. SG Supermarket chatbot 	has a high encyclopaedic affordance as it provides the end user with large amount of data on the promotions available in the 5 different supermarket in Singapore. It is split into 2 main category from which the user can view the promotions by: Promotional advertisement and promotional products. Even though these data are produced during runtime by retrieving from online websites and not stored within the application itself, it nonetheless provides the user with these huge amount of resources to view. 
+
+Secondly, spatial affordance refers to the ‘space’ in the application, in which are the end users able to navigate around the application easily through the vast amount of information that the application wish to bring across. SG Supermarket chatbot has a medium to low spatial affordance as being in a conversation, it is difficult to provide clear navigation to the users on how to access the various information like how a website or mobile application would have a navigation bar to help the user find their content. However, I feel that this spatial component is especially important in any application as it plays a major role in the usability of the application. Without the ease of navigation in the search for the desired content, the large amount of information are of no value. With that, I have a strong urge to combat this issue. I added a help command that provides the user with a set of instructions and examples on how they can go about interacting with the chatbot to gather their desired information. In fact, to put it simply, SG Supermarket chatbot is a search for promotions that can work just like how we search for information in Google. Users can simply enter “promo for milo” and the chatbot will go on to look for any offers available on products related to the search term (name of the product) – milo. The spatial affordance is further improved by the way I organise the list of promotions to be displayed to the users. Knowing that there may be quite a few items on offer, I decided to display them into a list of card views and they are sent out in the order of the supermarkets. 
+
+Thirdly, procedural affordance is described as the ability of the computer to execute conditional actions based on a set of rules. SG Supermarket chatbot is relatively high in procedural affordance as there is an need for the chatbot to understand the message being sent by the user and return the appropriate associated information. It goes through natural language processing to be able to identify the type of promotion requested by the user – advertisement from store or product. This is accomplished by constantly training the model with the various type of utterance that maybe sent by the end users. Having known the category, the requested type of information will then be processed and sent out to the user accordingly. For example, “promo for NTUC” – is detected as a store, it returns advertisement promotions from NTUC while “promo for milo” – is detected as a product, it returns the list of items related to milo.
+
+Lastly, participatory affordance represents the ability of the application to interact in different ways. SG Supermarket chatbot has medium participatory affordance as the users are limited to only a few ways to interact with the chatbot. The user can send message to convey the idea to the chatbot on what information they would like to get and they can also click on the ‘view details’ button to look into the details of the promotions. Looking at these restrictions, I tried to explore the sharing feature on Facebook Messenger and I included the share button to the promotion items which allows the user to share the joy with their family and friends – this in turn brings about the increases in the interaction between humans. 
+
+Overall, SG Supermarket chatbot provides a generally high interactive and immersive experience to its end users through the simulation a conversation just like a human being.
 
 **How does it make use of the new abilities of computers?**
+In my solution, I have incorporated the use of cloud solution by using the bot service on Microsoft Azure. Computers started off with solely a single purpose computers and later moved into a having multi-purpose computers that can do many different things. Servers are an example of huge network of computers connecting together to provide a resource or service for other computers which is known as client. Cloud solutions are a typical example of the use of servers where the servers are placed in a centralised location and the other client computers connect to it over the cloud – via the internet. 
+
+The idea of chatbot came from the famous person – Alan Turning who theorized that a truly intelligent machine is identical to a human in text-only conversation (). With the fast advancement of computers, that has become more and more powerful, has led to the evolution of Artificial intelligence – natural language processing that allowed the chatbot to converse just like a human. SG Supermarket chatbot utilise this new ability of the computer that interact just like any other human being.
+
+Without the advancement in the abilities of a computers – multi-purpose computer, machine learning would not have been possible as machine learning requires huge computing power to train a model. 
 
 **How does it build off other projects that you have seen?**
 
+
+**Overcoming challenges**
+Throughout the whole 6 weeks of development, I have faced a number of challenges and thankfully I managed to solve most of them.
+
+My initial idea of using Microsoft Bot Framework instead of coding the chatbot using the respective API e.g. Facebook Messenger and Telegram, was because I wanted to create a universal bot that I can publish to the different messaging platforms. However, as I work on the project, I realised the limitation of using it. It provides only the minimal structure that all the platforms share in common. Hence I have to place in additional codes to add functionalities that are specific to the respective platform. This was when I wanted to allow the user to share the promotions on the Facebook Messenger.
+
+On top of that, as Microsoft Bot Builder SDK 4 is new, there are really very little resources online that are useful whenever I face any issue with the codes. Often, I would look at the solution available for SDK 3 and try to understand the concept behind it. This allows me find out the relevant keyword to further look for a solution for SDK 4. I also do spend some of the time, searching through the Github’s issues to look for any similar issues.
+
+In addition, I am new to the language – Node JS and there are a lot of time where I am stuck not being able to get the desired output. This is because Node JS runs its threads asynchronously which is very different from the language – Java that I am familiar with. A lot of time, my codes returns the value before the logic is being processed. I went on to research and took some time to grasp the concept of “async”/”await”.
+
+Furthermore, originally, I wanted to use OCR (Optical Character Recognition) to get the individual promotional items, through the use of promotional advertisement images. However, the idea was not feasible as there is a need to recognise the position of each product and its information. However, with the limited knowledge on OCR, it will take me quite some time to accomplish this, especially with the need to create my own model and train it. With that, I approach another method instead - crawl information from the online supermarket website instead. 
+
+Not to mention, I am also new to LUIS. It was major challenge for me to understand some of the terms and how it works.  
+
+Indeed, my solution here is not yet perfect. If I was given more time, I hope to be able to increase the participatory affordance by allowing user can send their location and the chatbot will return the promotions available near the user.
+
 **Conclusion**
+Overall, I am glad to have been able to achieve the desired outcome for the project. The learning curve was really steep with most of the things being alien to me at the very beginning. This learning experience was exceptionally invaluable to me as I managed to create an application that is useful from scratch and this project has allowed me to show my thorough understanding of this module by applying the concepts of computational media where possible. 
 learn markdown language
