@@ -53,13 +53,17 @@ My goal of this week is to put up the connections as shown in my `solution archi
 
 Having my web application - endpoint up and available, I proceeded to create the bot service that can be used to publish the chatbot to the various channels such as `Telegram`, `Facebook Messenger` and `Skype`. 
 
-Next, I go into [LUIS](https://www.luis.ai/) and create my LUIS application for natural language processing of my bot. I spent some time here trying to train the various possible. Since it is my first 
+Next, I go into [LUIS](https://www.luis.ai/) and create my LUIS application for natural language processing of my bot. I spent some time here trying to train the various possible utterance. 
 
 Here are the [steps](dsds) to the Azure connection.
 
-Connect to luis. train utterance. publish to FB channel. 
+Connect to LUIS. Continue training the various utterance. Publish to FB channel. 
 
 ## Week 11
 Next, Start on documentation
+crawl the websites ... 
 ## Week 12
+Fix the bugs - create channel specific functionalities
+
 ## Week 13
+It's the week. I try to finish up the documentation and ensure that my chatbot is working well.
