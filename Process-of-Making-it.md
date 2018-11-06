@@ -68,10 +68,14 @@ After I manage to identify the intent, I proceeded to the next feature in attemp
 
 Hence, this has led me to use another approach which is to scrape the data off the supermarket website online. Even though, I am also unfamiliar with web scraping, but it is based on simple HTML and CSS which I have understood during lecture and tutorial. 
 
-I went to research and found that I could use `cheerio` Node JS library to help me in my scraping process.
+I went to research and found that I could use `Cheerio` Node JS library to help me in my scraping process. :cold_sweat:
 
 ## Week 12
-Fix the bugs - create channel specific functionalities
+Up to this week, my project is almost ready. I reviewed and thought that I could increase my participatory affordance by allowing the users to share the offer products to their family and friends.
+
+This week, I mainly fix some of the bugs and create channel specific functionalities - sharing element in Facebook.
+
+This idea was easier said than done. As mention before in week 9 that there are little resources online on Bot Builder SDK 4, I can only find the solution for SDK 3. In SDK 3, this is done using `sourceEvent`, while SDK 4, it was renamed to `channelData`. 
 
 ## Week 13
 It's the week. I tried to finish up the documentation and ensure that my chatbot is working well in preparation for the final presentation on Friday. 
