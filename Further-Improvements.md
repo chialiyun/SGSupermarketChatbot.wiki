@@ -1,5 +1,7 @@
 # Here are some features for enhancement
 
+If given more time, I hope to accomplish the following features as well:
+
 * Scrape the NTUC website more efficiently by adding filter to the website to retrieve "All products on Promotions" instead of going through all the products and look for the ones that are on offer
 
 * Accept location input from users and search for available promotions near the user
