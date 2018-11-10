@@ -1,13 +1,13 @@
 ![](https://github.com/chialiyun/SGSupermarketChatbot/blob/master/image/Logo.png)
 
 # SG Supermarket Chatbot
-* [Home](http)
-* [Documentation](Http)
-  * [1. Creation of Bot](http)
-  * [2. Hosting the Bot Service](http)
-  * [3. Natural Language Processing (NLP)](http)
-  * [4. Process Data from Third-Party Sources](http)
-  * [5. Advance Microsoft Bot Framework Features](http)
-* [Improvements](http)
-* [Process of Making it](http)
-* [Reflection](http)
+* [Home](https://github.com/chialiyun/SGSupermarketChatbot/wiki)
+* Documentation
+  * [1. Creation of Bot](https://github.com/chialiyun/SGSupermarketChatbot/wiki/1.-Creation-of-Bot)
+  * [2. Hosting the Bot Service](https://github.com/chialiyun/SGSupermarketChatbot/wiki/2.-Hosting-the-Bot-Service)
+  * [3. Natural Language Processing (NLP)](https://github.com/chialiyun/SGSupermarketChatbot/wiki/3.-Natural-Language-Processing-(NLP))
+  * [4. Process Data from Third-Party Sources](https://github.com/chialiyun/SGSupermarketChatbot/wiki/4.-Process-Data-from-Third-Party-Sources)
+  * [5. Advance Microsoft Bot Framework Features](https://github.com/chialiyun/SGSupermarketChatbot/wiki/5.-Advance-Microsoft-Bot-Framework-Features-SDK-4)
+* [Improvements](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Further-Improvements)
+* [Process of Making it](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Process-of-Making-it)
+* [Reflection](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Critical-Reflection)
