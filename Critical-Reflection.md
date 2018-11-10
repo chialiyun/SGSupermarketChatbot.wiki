@@ -23,12 +23,6 @@ Lastly, participatory affordance represents the ability of the application to in
 Overall, SG Supermarket chatbot provides a generally high interactive and immersive experience to its end users through the simulation a conversation just like a human being.
 
 **How does it make use of the new abilities of computers?**
-In my solution, I have incorporated the use of cloud solution by using the bot service on Microsoft Azure. Computers started off with solely a single purpose computers and later moved into a having multi-purpose computers that can do many different things. Servers are an example of huge network of computers connecting together to provide a resource or service for other computers which is known as client. Cloud solutions are a typical example of the use of servers where the servers are placed in a centralised location and the other client computers connect to it over the cloud – via the internet. 
-
-The idea of chatbot came from the famous person – Alan Turning who theorized that a truly intelligent machine is identical to a human in text-only conversation (). With the fast advancement of computers, that has become more and more powerful, has led to the evolution of Artificial intelligence – natural language processing that allowed the chatbot to converse just like a human. SG Supermarket chatbot utilise this new ability of the computer that interact just like any other human being.
-
-Without the advancement in the abilities of a computers – multi-purpose computer, machine learning would not have been possible as machine learning requires huge computing power to train a model. 
-
 Originally, even before supermarkets build their own websites, they have their promotional advertisements being published via newspapers. With the invention of computers, followed by the creation of World Wide Web, has led to the transition of physical hard copy of information into digital ones. Now that Internet has become so widely available, people can easily search for information online as and when they need.
 
 Having the information available online has allowed me to do web scraping to get the various information rather than storing the huge amount of data information into a database which I feel that it is unnecessary as of now. This new ability of computers – web scraping has made it easy to extract the essential information using HTML and CSS from websites.
@@ -38,17 +32,14 @@ In addition, social messaging platform is a result of the ability of computer…
 Finally, artificial intelligence is one of the new technology that builds into applications, for it to react like human being. The ability of the computer to build a model to provide natural language processing has allowed the chatbot to converse just like a human. SG Supermarket chatbot utilise this new ability of the computer that interact with the end users just like any other human being.
 
 **How does it build off other projects that you have seen?**
-Idea: SG supermarket application 
-Codewise  - build on top of the Microsoft’s bot builder – that has already put in place the structure of a chatbot.
-
-How I get this idea?
+**How I get this idea?**
 My brother had created a SG Supermarket Android Mobile Application quite some time back. When I was using it, I realised there are still some potential features that could be added to bring the application to its fullest to provide the best user experience for its end users. 
 
 Apart from just showing the advertisement promotions, I feel that it would be great if it allows the user to search for any promotional products. 
 
 As such, I wanted to revamp the application by creating a chatbot version of it as messaging platform has been popular among the general public. Moreover, building on these messaging platform as a chatbot does not require them to download an additional application which will get people more incline to use it. 
 
-How did I build it?
+**How did I build it?**
 It was built based on the open source Microsoft Bot Framework that has already laid out the structure to create a universal bot. There are quite samples provided in their GitHub which I used to build off at the start of my project – basic set up to listen for messages and sending a static message reply.
 I made use of the JSON response from a web link that my brother have generated from his server for the Android Mobile Application. This has allowed me to get the list of promotional advertisement without having to scrape from the various websites again.
 
