@@ -9,5 +9,6 @@
   * [4. Process Data from Third-Party Sources](https://github.com/chialiyun/SGSupermarketChatbot/wiki/4.-Process-Data-from-Third-Party-Sources)
   * [5. Advance Microsoft Bot Framework Features](https://github.com/chialiyun/SGSupermarketChatbot/wiki/5.-Advance-Microsoft-Bot-Framework-Features-SDK-4)
 * [Improvements](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Further-Improvements)
+* [Demonstration](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Demonstration)
 * [Process of Making it](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Process-of-Making-it)
 * [Reflection](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Critical-Reflection)
