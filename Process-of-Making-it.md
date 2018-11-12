@@ -81,3 +81,5 @@ This idea was easier said than done. As mention before in week 9 that there are 
 It's the week. I tried to finish up the documentation and ensure that my chatbot is working well in preparation for the final presentation on Friday. 
 
 Since my chatbot is finalised, I proceeded to create the video for SG Supermarket Chatbot, take screenshot of the final product and license the solution.
+
+Luckily, everything are working well as planned and I managed to finish my project as intended! :satisfied:
