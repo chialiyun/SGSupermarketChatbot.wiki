@@ -33,7 +33,7 @@ With this result, I moved on to try reading JSON from a website in attempt to sh
 Also, I created this repository and started pushing my codes into it.
 
 ## Week 9
-After managing to get the JSON result, I proceeded to display the result in `Card View`. I spent quite a bit of time here as I am using `Microsoft's Bot Builder SDK4` which was released not long ago and there was little resources online that are useful to me. 
+After managing to get the JSON result, I proceed to display the result in `Card View`. I spent quite a bit of time here as I am using `Microsoft's Bot Builder SDK4` which was released not long ago and there was little resources online that are useful to me. 
 
 I managed to send the `card` one by one. However, I feel that it is not very intuitive as there may be many promo advertisement and sending them individually may annoy the user. Hence, I am hoping to send the `cards` in the form of a list. I read the literature online and most of the provides me the solution that I have to include the `attachmentLayout` as `carousel`. However, those solutions I have found are for `Bot Builder SDK 3`, which is not very much applicable to me in terms of the syntax. Using the concept, I tried a few ways and finally got it to work as intended.
 
@@ -60,7 +60,7 @@ Here are the [steps](dsds) to the Azure connection according to the `solution ar
 I have also tried to create the `Facebook Messenger Chatbot` and publish the chatbot I have on Azure to `Facebook Messenger`. Here are the [steps](ttt) for it.
 
 ## Week 11
-This week, I started to do some parts of my documentation. 
+This week, I started to prepare some parts of my documentation. 
 
 With the connection up, I moved on to integrate LUIS into my codes where I tried to recognise the intent. It took me some time to understand the codes and make certain changes. 
 
@@ -75,11 +75,12 @@ Up to this week, my project is almost ready. I reviewed and thought that I could
 
 This week, I mainly fix some of the bugs and create channel specific functionalities - sharing element in Facebook.
 
-This idea was easier said than done. As mention before in week 9 that there are little resources online on Bot Builder SDK 4, I can only find the solution for SDK 3. In SDK 3, this is done using `sourceEvent`, while SDK 4, it was renamed to `channelData`. 
+This idea was easier said than done. As mention before in week 9 that there are little resources online on Bot Builder SDK 4, I can only find the solution for SDK 3. In SDK 3, this is done using `sourceEvent`, while SDK 4, it was renamed to `channelData`.  :relieved:
 
 ## Week 13
-It's the week. I tried to finish up the documentation and ensure that my chatbot is working well in preparation for the final presentation on Friday. 
+It's the final week!:fearful: I tried to finish up the documentation and ensure that my chatbot is working well in preparation for the final presentation on Friday. 
 
-Since my chatbot is finalised, I proceeded to create the video for SG Supermarket Chatbot, take screenshot of the final product and license the solution.
+Since my chatbot is finalised, I proceed to create the video for SG Supermarket Chatbot, take screenshot of the final product and license the solution.
+However, GitHub does not allow me to embed videos, only gif is allowed. As such, I converted the video to a gif of a few seconds and upload the video to youtube where the public and watch via a link instead. :smile:
 
 Luckily, everything are working well as planned and I managed to finish my project as intended! :satisfied:
