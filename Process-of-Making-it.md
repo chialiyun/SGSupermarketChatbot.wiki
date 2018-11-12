@@ -80,4 +80,4 @@ This idea was easier said than done. As mention before in week 9 that there are 
 ## Week 13
 It's the week. I tried to finish up the documentation and ensure that my chatbot is working well in preparation for the final presentation on Friday. 
 
-Since my chatbot is finalised, I proceeded to create the video for SG Supermarket Chatbot and license the solution.
+Since my chatbot is finalised, I proceeded to create the video for SG Supermarket Chatbot, take screenshot of the final product and license the solution.
