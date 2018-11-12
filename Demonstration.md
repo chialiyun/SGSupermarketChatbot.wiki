@@ -1,4 +1,7 @@
 # Video Demo
+![1. Getting Started](https://github.com/chialiyun/SGSupermarketChatbot/blob/master/image/Demo.gif)
+
+You may look at the full video demonstration [here](https://youtu.be/WRH_zIoczWw)
 
 # Screen Capture
 ![1. Getting Started](https://github.com/chialiyun/SGSupermarketChatbot/blob/master/image/Screenshot/Formatted%20Demo%20Screenshot/1.%20Getting%20Started.png)
