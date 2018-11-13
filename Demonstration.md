@@ -5,14 +5,23 @@
 You may look at the full video demonstration [here](https://youtu.be/WRH_zIoczWw)
 
 # Screen Capture
+
+Getting started with the chatbot (First Message).
+The chatbot will share with the user on what the chatbot is about and proceed to give the user a choice on which supermarket's advertisement promotion to show.
 ![1. Getting Started](https://github.com/chialiyun/SGSupermarketChatbot/blob/master/image/Screenshot/Formatted%20Demo%20Screenshot/1.%20Getting%20Started.png)
 
+A "Help" persistent menu comes alongside with the chatbot. This function aims to provide assistant to the user on how they can interact with the chatbot (what features SG supermarket provides)
 ![2. Help](https://github.com/chialiyun/SGSupermarketChatbot/blob/master/image/Screenshot/Formatted%20Demo%20Screenshot/2.%20Help.png)
 
+Below, the user ask for promotions on a product named - milo. As such, the chatbot goes to scrape the various supermarket website and look for milo related items that are on promotions and display them to the user in the category of store. 
+(Right is the milo related items in Fairprice NTUC, left top is from Cold Storage, left middle is from Giant and left bottom is from Sheng Siong)
 ![3. Product Promotions](https://github.com/chialiyun/SGSupermarketChatbot/blob/master/image/Screenshot/Formatted%20Demo%20Screenshot/3.%20Product%20Promo.png)
 
+Below, the user ask for advertisement promotions from a store. As such, the chatbot goes to retrieve information from a JSON output and display them to the user one by one.
 ![4. Store Advertisement Promotions](https://github.com/chialiyun/SGSupermarketChatbot/blob/master/image/Screenshot/Formatted%20Demo%20Screenshot/4.%20Advertisement%20Promo.png)
 
+Looking at each of the product promotions, the user can click on "Share" to share the information with their family and friends!
 ![5. Share Product Promotions](https://github.com/chialiyun/SGSupermarketChatbot/blob/master/image/Screenshot/Formatted%20Demo%20Screenshot/5.%20Share%20Product%20Promo.png)
 
+Looking at each of the advertisement promotion from a particular store, the user can click on "Share" to share the information with their family and friends!
 ![6. Share Store Advertisement Promotions](https://github.com/chialiyun/SGSupermarketChatbot/blob/master/image/Screenshot/Formatted%20Demo%20Screenshot/6.%20Share%20Advertisement%20Promo.png)
