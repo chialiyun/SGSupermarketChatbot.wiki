@@ -1,5 +1,5 @@
 # Video Demo
-![1. Getting Started](https://github.com/chialiyun/SGSupermarketChatbot/blob/master/image/Demo.gif)
+[![SG Supermarket Chatbot Demonstration](http://img.youtube.com/vi/WRH_zIoczWw/0.jpg)](http://www.youtube.com/watch?v=WRH_zIoczWw "SG Supermarket Chatbot Demonstration")
 
 You may look at the full video demonstration [here](https://youtu.be/WRH_zIoczWw)
 
