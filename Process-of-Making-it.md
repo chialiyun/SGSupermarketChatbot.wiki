@@ -49,7 +49,7 @@ Having the Azure account on hand, I began to create the `Azure Web Application` 
 This provides me with this endpoint (POST) - [Link](https://sgsupermarketbot.azurewebsites.net/api/messages)
 
 ## Week 10
-My goal of this week is to put up the connections as shown in my `solution architecture` on Azure.
+My goal of this week is to put up the connections on Azure as shown in my [`solution architecture diagram`](https://github.com/chialiyun/SGSupermarketChatbot#architecture-diagram).
 
 Having my web application - endpoint up and available, I proceeded to create the bot service that can be used to publish the chatbot to the various channels such as `Telegram`, `Facebook Messenger` and `Skype`. 
 
