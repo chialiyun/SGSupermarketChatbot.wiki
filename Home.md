@@ -4,23 +4,25 @@
 SG Supermarket bot allows users to easily access SG Supermarket promotions.
 
 ## Table of Content
+* [Home](https://github.com/chialiyun/SGSupermarketChatbot/wiki)
 * Documentation
-  * Creation of Bot
+  * [1. Creation of Bot](https://github.com/chialiyun/SGSupermarketChatbot/wiki/1.-Creation-of-Bot)
      * Web Service & Bot Adapter Creation
      * Dialog Prompt
      * Send Card View
-  * Hosting the Bot Service
+  * [2. Hosting the Bot Service](https://github.com/chialiyun/SGSupermarketChatbot/wiki/2.-Hosting-the-Bot-Service)
      * Azure Web App Service
      * Azure Bot Channels Registration Service
      * Connect & Publish bot to Channels
-  * Natural Language Processing (NLP)
+  * [3. Natural Language Processing (NLP)](https://github.com/chialiyun/SGSupermarketChatbot/wiki/3.-Natural-Language-Processing-(NLP))
      * Creating and Training Luis
      * Connecting to Luis
-  * Process Data from Third-Party Sources
+  * [4. Process Data from Third-Party Sources](https://github.com/chialiyun/SGSupermarketChatbot/wiki/4.-Process-Data-from-Third-Party-Sources)
      * Read JSON for advertisement promotions
      * Scrape supermarket website for products
-  * Advance Microsoft Bot Framework Features
+  * [5. Advance Microsoft Bot Framework Features](https://github.com/chialiyun/SGSupermarketChatbot/wiki/5.-Advance-Microsoft-Bot-Framework-Features-SDK-4)
      * Send Channel Specific Messages
-* Improvements
-* Process of Making it
-* Reflection
+* [Improvements](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Further-Improvements)
+* [Demonstration](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Demonstration)
+* [Process of Making it](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Process-of-Making-it)
+* [Reflection](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Critical-Reflection)
