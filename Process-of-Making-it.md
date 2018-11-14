@@ -77,7 +77,7 @@ The start of this week, I continued to scrape for information from Sheng Siong. 
 
 However, they used a more manual approach in displaying the detailed version of their products where they hard coded (statically) the structure of pop up windows within a JavaScript method instead of putting it into as a Uniform Resource Locator (URL) path. This has made a challenge for me as I do not have any URL link to direct my ChatBot to, to show the user the details of the product. I tried to replace the URL as JavaScript that would load the Sheng Siong webpage and trigger the onclick function. Unfortunately, I am limited by the ChatBot Framework that only accepts a proper URL text. Hence, I came up with a mitigation - form a search URL using the exact product name (e.g. https://allforyou.sg/search?q=Nestle+Milo+Actigen-E+Refill+400G). This way, it will only return that particular product and the user would simply just interact with their webpage as per normal.
 
-Up to this week, my project is almost ready. 
+With that completed, my project is almost ready. 
 
 I reviewed and thought that I could increase my participatory affordance by allowing the users to share the offer products to their family and friends.
 
