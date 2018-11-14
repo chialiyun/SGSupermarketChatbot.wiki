@@ -66,12 +66,20 @@ With the connection up, I moved on to integrate LUIS into my codes where I tried
 
 After I manage to identify the intent, I proceeded to the next feature in attempt to search for promotions based on the product name instead. My idea originally was to make use of Optical Character Recognition(OCR) to capture the data from the promotional advertisement images. However, it was proved to be not feasible at this stage as just by sending the whole image in, I am not able to relate the information (The price is for which product). Moreover, some does not return accurate results. Hence, in order to use OCR, there is a need to train a model to be able to identify the position of each product and its data and then send it to OCR for the translation of image to text. However, this would take up a lot of time as I am totally new to the concept of OCR and I would have to spend additional time to research on the literature online.
 
-Hence, this has led me to use another approach which is to scrape the data off the supermarket website online. Even though, I am also unfamiliar with web scraping, but it is based on simple HTML and CSS which I have understood during lecture and tutorial. 
+Hence, this has led me to use another approach which is to scrape the data off the supermarket website online. Even though, I am also unfamiliar with web scraping, but it is based on simple Hypertext Markup Language (HTML) and Cascading Style Sheets (CSS) which I have understood during lecture and tutorial. 
 
 I went to research and found that I could use `Cheerio` Node JS library to help me in my scraping process. :cold_sweat:
 
+With that, I managed to scrape information from FairPrice, Giant and Cold Storage as they have similar HTML layout. However, as Prime's website is under maintenance, I was not able to scrape it. 
+
 ## Week 12
-Up to this week, my project is almost ready. I reviewed and thought that I could increase my participatory affordance by allowing the users to share the offer products to their family and friends.
+The start of this week, I continued to scrape for information from Sheng Siong. It's website is a little out-dated as compared to the rest of the supermarket. Their approach of displaying its data is different from the rest as well. It has a hidden `div` that "stores" all of the necessary information for each of the product. This has made scraping relatively easy as I do not need to search for the HTML Document Object Model (DOM) that display the information that I want. 
+
+However, they used a more manual approach in displaying the detailed version of their products where they hard coded (statically) the structure of pop up windows within a JavaScript method instead of putting it into as a Uniform Resource Locator (URL) path. This has made a challenge for me as I do not have any URL link to direct my ChatBot to, to show the user the details of the product. I tried to replace the URL as JavaScript that would load the Sheng Siong webpage and trigger the onclick function. Unfortunately, I am limited by the ChatBot Framework that only accepts a proper URL text. Hence, I came up with a mitigation - form a search URL using the exact product name (e.g. https://allforyou.sg/search?q=Nestle+Milo+Actigen-E+Refill+400G). This way, it will only return that particular product and the user would simply just interact with their webpage as per normal.
+
+Up to this week, my project is almost ready. 
+
+I reviewed and thought that I could increase my participatory affordance by allowing the users to share the offer products to their family and friends.
 
 This week, I mainly fix some of the bugs and create channel specific functionalities - sharing element in Facebook.
 
