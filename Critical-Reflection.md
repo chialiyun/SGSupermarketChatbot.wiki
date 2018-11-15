@@ -7,7 +7,15 @@
 ***
 Throughout the whole semester of being introduced into this whole new world of "Computational Media Literacy", with the topics ranging from digital medium to machine learning, I have gain numerous insights that is outside of my academic study. 
 
+In the very first week of lecture, we were introduced to the term – digital medium and it is “new, powerful, unique and still developing its grammar”. There is a rise in the number of chatbot in recent years as people are moving towards social messaging platforms. As such, Chatbot becomes a new interface for people to get information. Moving from the time where people gets to know about promotions through newspapers, to now, with my solution, they can easily get the information and even make comparison among the different promotion available in different supermarkets. People would initially have to constantly flip around the newspaper but now these information are being laid out upfront to them.
 
+Next, we moved into the concepts of Internet and Servers – network of computers. We went through the process of development of early Internet. In my solution, I made use of Azure cloud services where I published my chatbot at. This has allowed for the connection to publish a Facebook Messenger chatbot where everyone with a Facebook account can access it. Without the network of computers that has made my chatbot solution feasible, just by having the codes in a local computer would not allowed public access to the chatbot.
+
+After the discussion on Intellectual property, I ponder if my solution would violate any copyrights issues as I am getting information from the supermarket’s website without their permission. As such, I went online to research about it and it was mentioned in the FairPrice’s website that “You may not modify, reproduce, copy or distribute any of the content on FairPrice On for commercial purposes without our prior consent”. With that, I believe that my solution will not infringe on their intellectual property rights as my solution is not commercialised and is not used for any monetary gain. 
+
+In addition, I have decided to use an open source language – NodeJS as it allows customisation to fit our own needs and requirements. Being an open source language, there would be a lot of sample solutions available on the Internet which would help me to pick the language at a faster pace. Furthermore, by coding in an open source language meant that people can reuse my codes and build on further. This way, I am contributing my part to the coding community.
+
+Lastly, the topic on machine learning and artificial intelligent discussed on how applications can constantly “learn” new items by itself. I believe this is something that we all look forward to in the near future in most of our applications where the applications can continually improve based on the user’s response. Currently, my solution is unable to do so and I hope to be able to empower my application with such ability to continually update its product list on its own as a future enhancement of my project after more research on Machine Learning.
 
 **Analyse the affordances of digital media it uses.**
 We were introduced to Janet Murray’s four main affordance in week 2 and they are: Encyclopaedic, Spatial, Procedural and Participatory. SG Supermarket chatbot has a high encyclopaedic and procedural affordance, with medium participatory and medium to low spatial affordance.
@@ -27,20 +35,21 @@ Originally, even before supermarkets build their own websites, they have their p
 
 Having the information available online has allowed me to do web scraping to get the various information rather than storing the huge amount of data information into a database which I feel that it is unnecessary as of now. This new ability of computers – web scraping has made it easy to extract the essential information using HTML and CSS from websites.
 
-In addition, social messaging platform is a result of the ability of computer…
-
 Finally, artificial intelligence is one of the new technology that builds into applications, for it to react like human being. The ability of the computer to build a model to provide natural language processing has allowed the chatbot to converse just like a human. SG Supermarket chatbot utilise this new ability of the computer that interact with the end users just like any other human being.
 
 **How does it build off other projects that you have seen?**
-**How I get this idea?**
+Idea: SG supermarket application 
+Codewise  - build on top of the Microsoft’s bot builder – that has already put in place the structure of a chatbot.
+
+How I get this idea?
 My brother had created a SG Supermarket Android Mobile Application quite some time back. When I was using it, I realised there are still some potential features that could be added to bring the application to its fullest to provide the best user experience for its end users. 
 
 Apart from just showing the advertisement promotions, I feel that it would be great if it allows the user to search for any promotional products. 
 
 As such, I wanted to revamp the application by creating a chatbot version of it as messaging platform has been popular among the general public. Moreover, building on these messaging platform as a chatbot does not require them to download an additional application which will get people more incline to use it. 
 
-**How did I build it?**
-It was built based on the open source Microsoft Bot Framework that has already laid out the structure to create a universal bot. There are quite samples provided in their GitHub which I used to build off at the start of my project – basic set up to listen for messages and sending a static message reply.
+How did I build it?
+It was built based on the [open source Microsoft Bot Framework](https://github.com/Microsoft/botbuilder-js) that has already laid out the structure to create a universal bot. There are quite a number [samples](https://github.com/Microsoft/BotBuilder-Samples) provided in their GitHub which I used to build off at the start of my project – basic set up to listen for messages and sending a static message reply.
 I made use of the JSON response from a web link that my brother have generated from his server for the Android Mobile Application. This has allowed me to get the list of promotional advertisement without having to scrape from the various websites again.
 
 **Overcoming challenges**
@@ -61,6 +70,5 @@ Not to mention, I am also new to LUIS (Language Understanding Intelligent Servic
 Indeed, my solution here is not yet perfect. If I was given more time, I hope to be able to increase the participatory affordance by allowing user can send their location and the chatbot will return the promotions available near the user.
 
 **Conclusion**
-Overall, I am glad to have been able to achieve the desired outcome for the project. The learning curve was really steep with most of the things being alien to me at the very beginning. This learning experience was exceptionally invaluable to me as I managed to create an application that is useful from scratch and this project has allowed me to show my thorough understanding of this module by applying the concepts of computational media where possible. 
+Overall, I am glad to have been able to achieve the desired outcome for the project. The learning curve was really steep with most of the things being alien to me at the very beginning. In addition, of all documentation types, I decided to choose to place my documentation on GitHub. This is the first time that I deal with markdown languages. Even though, it is not as challenging as picking up a brand new programming language, but I am glad it turned out well. This learning experience was exceptionally invaluable to me as I managed to create an application that is useful from scratch and this project has allowed me to show my thorough understanding of this module by applying the concepts of computational media where possible. 
 
-learn markdown language
