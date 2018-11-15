@@ -77,5 +77,3 @@ Researching for other similar solutions, I believe being able to retrieve promot
 
 Overall, I am glad to have been able to achieve the desired outcome for the project. The learning curve was really steep with most of the things being alien to me at the very beginning. In addition, of all documentation types, I decided to choose to place my documentation on GitHub. This is the first time that I deal with markdown languages. Even though, it is not as challenging as picking up a brand new programming language, but I am glad it turned out well. This learning experience was exceptionally invaluable to me as I managed to create an application that is useful from scratch and this project has allowed me to show my thorough understanding of this module by applying the concepts of computational media where possible. 
 
-
-(2564 Words)
