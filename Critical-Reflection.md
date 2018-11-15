@@ -1,10 +1,7 @@
 **SGSupermarket chatbot** provides the user with the various promotions available in the 5 different supermarkets (NTUC, Giant, Cold Storage, Prime and Sheng Siong) in Singapore islandwide. It was built using Microsoft's Bot Framework that provides the us - developer with the structure to develop a universal bot which can be published to all different platforms (Facebook Messenger, Telegram, Slack and Skype).
 
-***
-
 **How does it connect to ideas you have learned?**
 
-***
 Throughout the whole semester of being introduced into this whole new world of "Computational Media Literacy", with the topics ranging from digital medium to machine learning, I have gain numerous insights that is outside of my academic study. 
 
 In the very first week of lecture, we were introduced to the term – digital medium and it is “new, powerful, unique and still developing its grammar”. There is a rise in the number of chatbot in recent years as people are moving towards social messaging platforms. As such, Chatbot becomes a new interface for people to get information. Moving from the time where people gets to know about promotions through newspapers, to now, with my solution, they can easily get the information and even make comparison among the different promotion available in different supermarkets. People would initially have to constantly flip around the newspaper but now these information are being laid out upfront to them.
@@ -18,6 +15,7 @@ In addition, I have decided to use an open source language – NodeJS as it allo
 Lastly, the topic on machine learning and artificial intelligent discussed on how applications can constantly “learn” new items by itself. I believe this is something that we all look forward to in the near future in most of our applications where the applications can continually improve based on the user’s response. Currently, my solution is unable to do so and I hope to be able to empower my application with such ability to continually update its product list on its own as a future enhancement of my project after more research on Machine Learning.
 
 **Analyse the affordances of digital media it uses.**
+
 We were introduced to Janet Murray’s four main affordance in week 2 and they are: Encyclopaedic, Spatial, Procedural and Participatory. SG Supermarket chatbot has a high encyclopaedic and procedural affordance, with medium participatory and medium to low spatial affordance.
 
 Firstly, encyclopaedic affordance is defined as containing huge amount of information. SG Supermarket chatbot 	has a medium encyclopaedic affordance as it provides the end user with large amount of data on the promotions available in the 5 different supermarket in Singapore. It is split into 2 main category in which the user can view the promotions by: Promotional advertisement and promotional products. It has a generally higher encyclopaedic affordance to the end users as compared to 5 other supermarket’s online website as it allows access to a combination of all of the information available in the separate sites. However, the encyclopaedic affordance is then reduced as these data are produced during runtime by retrieving from online websites and are only temporarily stored in the variables instead of any database of the application itself. 
@@ -31,6 +29,7 @@ Lastly, participatory affordance represents the ability of the application to in
 Overall, SG Supermarket chatbot provides a generally high interactive and immersive experience to its end users through the simulation a conversation just like a human being.
 
 **How does it make use of the new abilities of computers?**
+
 Originally, even before supermarkets build their own websites, they have their promotional advertisements being published via newspapers. With the invention of computers, followed by the creation of World Wide Web, has led to the transition of physical hard copy of information into digital ones. Now that Internet has become so widely available, people can easily search for information online as and when they need.
 
 Having the information available online has allowed me to do web scraping to get the various information rather than storing the huge amount of data information into a database which I feel that it is unnecessary as of now. This new ability of computers – web scraping has made it easy to extract the essential information using HTML and CSS from websites.
@@ -38,21 +37,22 @@ Having the information available online has allowed me to do web scraping to get
 Finally, artificial intelligence is one of the new technology that builds into applications, for it to react like human being. The ability of the computer to build a model to provide natural language processing has allowed the chatbot to converse just like a human. SG Supermarket chatbot utilise this new ability of the computer that interact with the end users just like any other human being.
 
 **How does it build off other projects that you have seen?**
-Idea: SG supermarket application 
-Codewise  - build on top of the Microsoft’s bot builder – that has already put in place the structure of a chatbot.
 
-How I get this idea?
+_How I get this idea?_
+
 My brother had created a SG Supermarket Android Mobile Application quite some time back. When I was using it, I realised there are still some potential features that could be added to bring the application to its fullest to provide the best user experience for its end users. 
 
 Apart from just showing the advertisement promotions, I feel that it would be great if it allows the user to search for any promotional products. 
 
 As such, I wanted to revamp the application by creating a chatbot version of it as messaging platform has been popular among the general public. Moreover, building on these messaging platform as a chatbot does not require them to download an additional application which will get people more incline to use it. 
 
-How did I build it?
+_How did I build it?_
+
 It was built based on the [open source Microsoft Bot Framework](https://github.com/Microsoft/botbuilder-js) that has already laid out the structure to create a universal bot. There are quite a number [samples](https://github.com/Microsoft/BotBuilder-Samples) provided in their GitHub which I used to build off at the start of my project – basic set up to listen for messages and sending a static message reply.
 I made use of the JSON response from a web link that my brother have generated from his server for the Android Mobile Application. This has allowed me to get the list of promotional advertisement without having to scrape from the various websites again.
 
 **Overcoming challenges**
+
 Throughout the whole 6 weeks of development, I have faced a number of challenges and thankfully I managed to solve most of them.
 
 Below are some of my major challenges and how I went about solving them:
@@ -70,5 +70,6 @@ Not to mention, I am also new to LUIS (Language Understanding Intelligent Servic
 Indeed, my solution here is not yet perfect. If I was given more time, I hope to be able to increase the participatory affordance by allowing user can send their location and the chatbot will return the promotions available near the user.
 
 **Conclusion**
+
 Overall, I am glad to have been able to achieve the desired outcome for the project. The learning curve was really steep with most of the things being alien to me at the very beginning. In addition, of all documentation types, I decided to choose to place my documentation on GitHub. This is the first time that I deal with markdown languages. Even though, it is not as challenging as picking up a brand new programming language, but I am glad it turned out well. This learning experience was exceptionally invaluable to me as I managed to create an application that is useful from scratch and this project has allowed me to show my thorough understanding of this module by applying the concepts of computational media where possible. 
 
