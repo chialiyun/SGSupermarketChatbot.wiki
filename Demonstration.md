@@ -1,6 +1,7 @@
 # Video Demo
 
-[![SG Supermarket Chatbot Demonstration](http://img.youtube.com/vi/WRH_zIoczWw/0.jpg)](http://www.youtube.com/watch?v=WRH_zIoczWw "SG Supermarket Chatbot Demonstration")
+[![SG Supermarket Chatbot Demonstration](http://img.youtube.com/vi/438SFBjJ3rY/0.jpg)](http://www.youtube.com/watch?v=438SFBjJ3rY "")
+
 
 You may look at the full video demonstration [here](https://youtu.be/WRH_zIoczWw)
 
