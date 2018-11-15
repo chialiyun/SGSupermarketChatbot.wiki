@@ -3,10 +3,10 @@
 ## Week 7
 It is the first week after Professor Andy shared with us on the details on the deliverables of our final project. I went to brainstorm for ideas and researched on the feasibility of the ideas. After much considerations, I decided to create a chatbot on the promotions from various supermarkets in Singapore, namely NTUC, Giant, Cold Storage, Prime and Sheng Siong. 
 
-**Why did I make it?**
-
+### Why did I make it?
 Having the different supermarkets available selling the similar products and given different promotions available at times, it is tedious of the users to keep track of the promotions and get the wanted product at the most affordable price. Currently, the way to check on the promotions would be to go onto the respective supermarket's website and search on the products and make our own comparison.
 
+### What does it do?
 Through my chatbot - @sgsupermarket
 * user can simply ask for a product to get a list of similar products that are on offer
 * user can also look at the various promotional advertisement from different supermarkets
