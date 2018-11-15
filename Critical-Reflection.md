@@ -67,6 +67,7 @@ Furthermore, originally, I wanted to use OCR (Optical Character Recognition) to 
 
 Not to mention, I am also new to LUIS (Language Understanding Intelligent Service). It was a major challenge for me to understand some of the terms and try to incorporate it into my codes to build natural language understanding to my chatbot. I was worried that I might not be able to get it to work as intended as after many tries, I still did not managed to get the intent. I went through numerous online tutorial and documentation to understand the concepts of how LUIS works.
 
+**Critical Analysis for my solution**
 Indeed, my solution here is not yet perfect. If I have more time, I hope to be able to increase the participatory affordance by allowing user can send their location and the chatbot will return the promotions available near the user. This way, the end users have more ways to interact with my chatbot and get meaningful information out of it. On top of it, to provide better analysis for our users, instead of just returning all of the related promotional product, I can provide a quick summary on the cheapest items and also based it off the user's preferred products too using Machine Learning.
 
 Researching for other similar solutions, I believe being able to retrieve promotions by product name is my unique selling point as they are only able to show the advertisement promotions. 
