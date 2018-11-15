@@ -19,10 +19,10 @@ SG Supermarket bot allows users to easily access SG Supermarket promotions.
      * [Improve LUIS's prediction Accuracy](https://github.com/chialiyun/SGSupermarketChatbot/wiki/3.-Natural-Language-Processing-(NLP)#improve-luiss-prediction-accuracy)
      * [Connecting to Luis](https://github.com/chialiyun/SGSupermarketChatbot/wiki/3.-Natural-Language-Processing-(NLP)#connecting-chatbot-to-luis)
   * [4. Process Data from Third-Party Sources](https://github.com/chialiyun/SGSupermarketChatbot/wiki/4.-Process-Data-from-Third-Party-Sources)
-     * Read JSON for advertisement promotions
-     * Scrape supermarket website for products
+     * [Read JSON for advertisement promotions](https://github.com/chialiyun/SGSupermarketChatbot/wiki/4.-Process-Data-from-Third-Party-Sources#read-json-for-advertisement-promotions)
+     * [Scrape supermarket website for products](https://github.com/chialiyun/SGSupermarketChatbot/wiki/4.-Process-Data-from-Third-Party-Sources#scrape-supermarket-website-for-products)
   * [5. Advance Microsoft Bot Framework Features](https://github.com/chialiyun/SGSupermarketChatbot/wiki/5.-Advance-Microsoft-Bot-Framework-Features-SDK-4)
-     * Send Channel Specific Messages
+     * [Send Channel Specific Messages](https://github.com/chialiyun/SGSupermarketChatbot/wiki/5.-Advance-Microsoft-Bot-Framework-Features-SDK-4#channel-specific-messages)
 * [Improvements](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Further-Improvements)
 * [Demonstration](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Demonstration)
 * [Process of Making it](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Process-of-Making-it)
