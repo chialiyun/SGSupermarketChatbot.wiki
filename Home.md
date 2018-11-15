@@ -7,16 +7,17 @@ SG Supermarket bot allows users to easily access SG Supermarket promotions.
 * [Home](https://github.com/chialiyun/SGSupermarketChatbot/wiki)
 * Documentation
   * [1. Creation of Bot](https://github.com/chialiyun/SGSupermarketChatbot/wiki/1.-Creation-of-Bot)
-     * Web Service & Bot Adapter Creation
-     * Dialog Prompt
-     * Send Card View
+     * [Web Service & Bot Adapter Creation](https://github.com/chialiyun/SGSupermarketChatbot/wiki/1.-Creation-of-Bot#web-service--bot-adapter-creation)
+     * [Dialog Prompt](https://github.com/chialiyun/SGSupermarketChatbot/wiki/1.-Creation-of-Bot#dialog-prompt)
+     * [Send Card View](https://github.com/chialiyun/SGSupermarketChatbot/wiki/1.-Creation-of-Bot#card-view)
   * [2. Hosting the Bot Service](https://github.com/chialiyun/SGSupermarketChatbot/wiki/2.-Hosting-the-Bot-Service)
-     * Azure Web App Service
-     * Azure Bot Channels Registration Service
-     * Connect & Publish bot to Channels
+     * [Azure Web App Service](https://github.com/chialiyun/SGSupermarketChatbot/wiki/2.-Hosting-the-Bot-Service#azure-web-app-service)
+     * [Azure Bot Channels Registration Service](https://github.com/chialiyun/SGSupermarketChatbot/wiki/2.-Hosting-the-Bot-Service#azure-bot-channels-registration-service)
+     * [Connect & Publish bot to Channels](https://github.com/chialiyun/SGSupermarketChatbot/wiki/2.-Hosting-the-Bot-Service#connect--publish-bot-to-channels)
   * [3. Natural Language Processing (NLP)](https://github.com/chialiyun/SGSupermarketChatbot/wiki/3.-Natural-Language-Processing-(NLP))
-     * Creating and Training Luis
-     * Connecting to Luis
+     * [Creating and Training Luis](https://github.com/chialiyun/SGSupermarketChatbot/wiki/3.-Natural-Language-Processing-(NLP)#creating-and-training-luis)
+     * [Improve LUIS's prediction Accuracy](https://github.com/chialiyun/SGSupermarketChatbot/wiki/3.-Natural-Language-Processing-(NLP)#improve-luiss-prediction-accuracy)
+     * [Connecting to Luis](https://github.com/chialiyun/SGSupermarketChatbot/wiki/3.-Natural-Language-Processing-(NLP)#connecting-chatbot-to-luis)
   * [4. Process Data from Third-Party Sources](https://github.com/chialiyun/SGSupermarketChatbot/wiki/4.-Process-Data-from-Third-Party-Sources)
      * Read JSON for advertisement promotions
      * Scrape supermarket website for products
