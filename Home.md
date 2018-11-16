@@ -5,7 +5,7 @@ SG Supermarket bot allows users to easily access SG Supermarket promotions.
 
 ## Table of Content
 * [Home](https://github.com/chialiyun/SGSupermarketChatbot/wiki)
-* Documentation
+* [Documentation](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Documentation)
   * [1. Creation of Bot](https://github.com/chialiyun/SGSupermarketChatbot/wiki/1.-Creation-of-Bot)
      * [Web Service & Bot Adapter Creation](https://github.com/chialiyun/SGSupermarketChatbot/wiki/1.-Creation-of-Bot#web-service--bot-adapter-creation)
      * [Dialog Prompt](https://github.com/chialiyun/SGSupermarketChatbot/wiki/1.-Creation-of-Bot#dialog-prompt)
