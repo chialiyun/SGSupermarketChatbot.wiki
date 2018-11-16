@@ -9,7 +9,7 @@ Here are the items that you will need to have:
 
 ## How to make it?
 Here are the summary list of steps to the creation of SG Supermarket Chatbot. 
-In each step, you will be shown a brief description of the step and you will be given the link to look at the details.
+In each step, you will be shown a brief description on the step and you will be given the link to look at the details.
 
 ### Steps to creating SG Supermarket Chatbot
 1. [You have to set up the chatbot](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Documentation#step-1-creating-sg-supermarket-chatbot)
