@@ -47,14 +47,16 @@ JSON response from the following link:
    ```
    https://khubite.000webhostapp.com/app/sg_supermarket/data_v1.json
    ```
+   
+   It provides the list of advertisement promotions from all supermarket which we can use it.
+
+   You can read more about reading JSON from website's response body from [here](https://github.com/chialiyun/SGSupermarketChatbot/wiki/4.-Process-Data-from-Third-Party-Sources#scrape-supermarket-website-for-products)
 
 2. Scrape from various supermarket website (for offer products)
 
    In order to get the information on the products that are on offers from the various supermarket, one of the way to get the information would be to scrape the online available website, since the information is readily available on the website.
 
    You can read more about web scraping from [here](https://github.com/chialiyun/SGSupermarketChatbot/wiki/4.-Process-Data-from-Third-Party-Sources#scrape-supermarket-website-for-products)
-
-You can read more details on the processing data [here](https://github.com/chialiyun/SGSupermarketChatbot/wiki/4.-Process-Data-from-Third-Party-Sources).
 
 #### Step 5: Add channel specific messages
 
