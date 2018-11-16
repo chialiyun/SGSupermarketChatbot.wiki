@@ -21,6 +21,6 @@ A "Help" persistent menu comes alongside with the chatbot. This function aims to
             ![](https://github.com/chialiyun/SGSupermarketChatbot/raw/master/image/Screenshot/Formatted%20Demo%20Screenshot/5.%20Share%20Product%20Promo.png)
     4. `promo for <supermarket store name e.g. fairprice>`: Will return you the advertisement promotions from the particular supermarket store. In this command, the chatbot goes to retrieve information from a JSON output and display them to the user one by one. 
         ![](https://github.com/chialiyun/SGSupermarketChatbot/raw/master/image/Screenshot/Formatted%20Demo%20Screenshot/4.%20Advertisement%20Promo.png)
-         * `View Details` Button: This button redirects you to look at the advertisement promotions
+         * `View Details` Button: This button redirects you to look at the full advertisement promotions
          * `Share` Button: This button allows you to share the advertisement promotion information with your family and friend!
             ![](https://github.com/chialiyun/SGSupermarketChatbot/raw/master/image/Screenshot/Formatted%20Demo%20Screenshot/6.%20Share%20Advertisement%20Promo.png)
