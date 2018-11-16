@@ -24,7 +24,9 @@ I intend to publish out SG Supermarket Chatbot to multiple channels (in my futur
 You can read more details on the creation of bot [here](https://github.com/chialiyun/SGSupermarketChatbot/wiki/1.-Creation-of-Bot).
 
 #### Step 2: Deploy the chatbot to Azure and connect to channels
-As I am using Microsoft Bot Framework, hosted my chatbot on Microsoft's Azure. 
+As I am using Microsoft Bot Framework, I hosted my chatbot on `Azure`. 
+
+`Azure` is a cloud computing platform and service by Microsoft. By hosting the chatbot to Azure allows public access to our chatbot. Furthermore, we can use Azure to register the bot service which will allow the connection to the different chatbot platforms (Facebook Messenger, Telegram, Slack, E-mail and more).
 
 You can read more details on the hosting of bot [here](https://github.com/chialiyun/SGSupermarketChatbot/wiki/2.-Hosting-the-Bot-Service).
 
