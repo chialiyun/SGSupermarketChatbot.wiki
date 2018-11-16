@@ -33,13 +33,17 @@ As I am using Microsoft Bot Framework, I hosted my chatbot on `Azure`.
 You can read more details on the hosting of bot [here](https://github.com/chialiyun/SGSupermarketChatbot/wiki/2.-Hosting-the-Bot-Service).
 
 #### Step 3: Get the chatbot to understand natural language
-Natural Language processing is an important factor in a chatbot. It allows for the chatbot to converse in a natural way so that it will not sound very robotic. 
+Natural Language processing is an important factor in a chatbot. It allows for the chatbot to converse in a natural way so that it will not sound very robotic. However, this step is optional and only necessary if you wants your bot to be 'smarter' in understanding different ways of queries from the user. If you are a beginner, you may want to skip this step first.
 
 There are a lot natural language processing solutions available such as `Microsoft's Language Understanding Intelligent Service (LUIS)` and `Google's Dialog Flow`. In SGSupermarket chatbot, we will be using Microsoft's LUIS to be consistent throughout our solution by using Microsoft's product. 
+
+Here, using `LUIS`, we constantly input the various possible kinds of utterance that we would like recognize and train it. 
 
 You can read more details on how I incorporate natural language processing into SG Supermarket [here](https://github.com/chialiyun/SGSupermarketChatbot/wiki/2.-Hosting-the-Bot-Service).
 
 #### Step 4: Get the information - Advertisement promotions and product promotions
+
+After getting the chatbot ready to accept the different kinds of messages, we move on to implement the various method calls to retrieve necessary data that is required to be send out to the users.
 
 The content of SG Supermarket is obtained from 2 ways:
 1. Read JSON from website's response (for advertisement promotions)
