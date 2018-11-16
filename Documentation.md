@@ -21,7 +21,7 @@ In SG Supermarket Chatbot, we are using Microsoft Bot Framework that allows us t
 
 I intend to publish out SG Supermarket Chatbot to multiple channels (in my future implementation), so that people can reach out using their preferred social messaging platform. As such, Microsoft Bot Framework is more suitable to be used instead.
 
-You can read more details on the creation of bot [here] (https://github.com/chialiyun/SGSupermarketChatbot/wiki/1.-Creation-of-Bot).
+You can read more details on the creation of bot [here](https://github.com/chialiyun/SGSupermarketChatbot/wiki/1.-Creation-of-Bot).
 
 #### Step 2: Deploy the chatbot to Azure and connect to channels
 
