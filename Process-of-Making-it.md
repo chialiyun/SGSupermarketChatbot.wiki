@@ -94,15 +94,4 @@ However, GitHub does not allow me to embed videos, only gif is allowed. As such,
 Luckily, everything are working well as planned and I managed to finish my project as intended! :satisfied:
 
 ### How it works?
-Having completed the chatbot, here is how my chatbot works! 😄 
-
-1. In `Facebook Messenger`, search for SGSupermarket in the search bar and select it.
-2. A chat platform will appear and you can interact with it in the following way:
-    1. `Get Started`: Will return you what SGSupermarket chatbot can do and also prompt you with the various supermarket to which you want to get their advertisement promotions for.
-        ![](https://github.com/chialiyun/SGSupermarketChatbot/raw/master/image/Screenshot/Formatted%20Demo%20Screenshot/1.%20Getting%20Started.png)
-    2. `Help`: Will return you with a "manual" on how can you interact with SGSupermarket
-        ![](https://github.com/chialiyun/SGSupermarketChatbot/raw/master/image/Screenshot/Formatted%20Demo%20Screenshot/2.%20Help.png)
-    3. `promo for <product name e.g. milo>`: Will return you the promotions available for the particular product from all 5 different supermarkets (except for Prime as it is under maintenance)
-        ![](https://github.com/chialiyun/SGSupermarketChatbot/raw/master/image/Screenshot/Formatted%20Demo%20Screenshot/3.%20Product%20Promo.png)
-    4. `promo for <supermarket store name e.g. fairprice>`: Will return you the advertisement promotions from the particular supermarket store.
-        ![](https://github.com/chialiyun/SGSupermarketChatbot/raw/master/image/Screenshot/Formatted%20Demo%20Screenshot/4.%20Advertisement%20Promo.png)
+Having completed the chatbot, [here](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Demonstration#how-it-works) is how my chatbot works! 😄 
