@@ -39,7 +39,7 @@ There are a lot natural language processing solutions available such as `Microso
 
 Here, using `LUIS`, we constantly input the various possible kinds of utterance that we would like recognize and train it. 
 
-You can read more details on how I incorporate natural language processing into SG Supermarket [here](https://github.com/chialiyun/SGSupermarketChatbot/wiki/2.-Hosting-the-Bot-Service).
+You can read more details on how I incorporate natural language processing into SG Supermarket [here](https://github.com/chialiyun/SGSupermarketChatbot/wiki/3.-Natural-Language-Processing-(NLP)).
 
 #### Step 4: Get the information - Advertisement promotions and product promotions
 
