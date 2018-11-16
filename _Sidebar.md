@@ -11,7 +11,7 @@
 * [Improvements](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Further-Improvements)
 * [Demonstration](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Demonstration)
   * [Video Demo](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Demonstration#video-demo)
-  * [Screen Capture](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Demonstration#screen-capture)
+  * [How it works?](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Demonstration#how-it-works)
 * [Process of Making it](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Process-of-Making-it)
   * Weekly Process
   * [Why did I make it?](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Process-of-Making-it#why-did-i-make-it)
