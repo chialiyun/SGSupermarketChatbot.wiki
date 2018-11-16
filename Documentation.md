@@ -39,7 +39,12 @@ You can read more details on how I incorporate natural language processing into 
 
 #### Step 4: Get the information - Advertisement promotions and product promotions
 
+The content of SG Supermarket is obtained from 2 ways:
+1. Read JSON from website's response (for advertisement promotions)
+This API is built from website 
+Here is the link :[](https://khubite.000webhostapp.com/app/sg_supermarket/data_v1.json)
 
+2. Scrape from various supermarket website (for offer products)
 
 You can read more details on the processing data [here](https://github.com/chialiyun/SGSupermarketChatbot/wiki/4.-Process-Data-from-Third-Party-Sources).
 
