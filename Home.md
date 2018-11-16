@@ -28,7 +28,7 @@ SG Supermarket bot allows users to easily access SG Supermarket promotions.
   * [Video Demo](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Demonstration#video-demo)
   * [Screen Capture](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Demonstration#screen-capture)
 * [Process of Making it](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Process-of-Making-it)
-  * Weekly Process
+  * [Weekly Process](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Process-of-Making-it#week-7)
   * [Why did I make it?](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Process-of-Making-it#why-did-i-make-it)
   * [What does it do?](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Process-of-Making-it#what-does-it-do)
   * [How it works?](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Process-of-Making-it#how-it-works)
