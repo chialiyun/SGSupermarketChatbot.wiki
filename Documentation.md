@@ -63,8 +63,8 @@ The content of SG Supermarket is obtained from 2 ways:
 
 #### Step 5: Add channel specific messages
 
-As mentioned in [step 1](http://dsada.com) that we used Microsoft Bot Framework, it provides a universal bot which meant that only common basic features among the different chatbot platform.
+As mentioned in [step 1](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Documentation#step-1-creating-sg-supermarket-chatbot) that we are using Microsoft Bot Framework, it allows the creation of a universal bot. Being a universal bot meant that only common basic features among the different chatbot platform are made easily available.
 
-Platform specific features will not be available. 
+However, platform specific features will not be available by using methods from Microsoft's `BotBuilder`. We have to add in `channeldata` into our message that will be sent out. Within the `channeldata`, we include the structure of specific function based on the documentations by the respective chatbot platform.
 
 You can read more details on channel specific messages [here](https://github.com/chialiyun/SGSupermarketChatbot/wiki/5.-Advance-Microsoft-Bot-Framework-Features-SDK-4).
