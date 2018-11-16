@@ -17,7 +17,7 @@ Here are the list of steps to the creation of SG Supermarket Chatbot
 5. Add channel specific messages
 
 #### Step 1: Creating SG Supermarket Chatbot
-In SG Supermarket Chatbot, we are using Microsoft Bot Framework that allows us to create a universal bot that can be published to the various other platforms rather than just creating a Facebook Messenger Specific chatbot. 
+In SG Supermarket Chatbot, we are using `Microsoft Bot Framework` that allows us to create a universal bot that can be published to the various other platforms rather than just creating a Facebook Messenger Specific chatbot. 
 
 I intend to publish out SG Supermarket Chatbot to multiple channels (in my future implementation), so that people can reach out using their preferred social messaging platform. As such, Microsoft Bot Framework is more suitable to be used instead.
 
