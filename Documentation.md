@@ -8,7 +8,7 @@ Here are the items that you will need to have:
 5. [Azure Subscription](https://azure.microsoft.com/en-us/free/?ref=microsoft.com&utm_source=microsoft.com&utm_medium=docs&utm_campaign=visualstudio) - Required to publish the chatbot for public usage in the various platform (e.g. embed in webpage, Facebook Messenger, Telegram, Slack, etc.)
 
 ## How to make it?
-Here are the list of steps to the creation of SG Supermarket Chatbot
+Here are the summary list of steps to the creation of SG Supermarket Chatbot
 ### Steps to creating SG Supermarket Chatbot
 1. [You have to set up the chatbot](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Documentation#step-1-creating-sg-supermarket-chatbot)
 2. [Deploy the chatbot to Azure and connect to channels](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Documentation#step-2-deploy-the-chatbot-to-azure-and-connect-to-channels)
