@@ -52,10 +52,12 @@ JSON response from the following link:
 
    In order to get the information on the products that are on offers from the various supermarket, one of the way to get the information would be to scrape the online available website, since the information is readily available on the website.
 
-   Scraping is ...
+   You can read more about web scraping from [here](https://github.com/chialiyun/SGSupermarketChatbot/wiki/4.-Process-Data-from-Third-Party-Sources#scrape-supermarket-website-for-products)
 
 You can read more details on the processing data [here](https://github.com/chialiyun/SGSupermarketChatbot/wiki/4.-Process-Data-from-Third-Party-Sources).
 
 #### Step 5: Add channel specific messages
+
+
 
 You can read more details on channel specific messages [here](https://github.com/chialiyun/SGSupermarketChatbot/wiki/5.-Advance-Microsoft-Bot-Framework-Features-SDK-4).
