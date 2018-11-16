@@ -10,8 +10,21 @@ Here are the items that you will need to have:
 ## How to make it?
 Here are the list of steps to the creation of SG Supermarket Chatbot
 ### Steps to creating SG Supermarket Chatbot
-1. You have to set up the chatbot
-2. Get the chatbot to understand natural language
-3. Get the information - Advertisement promotions and product promotions
-4. Deploy the chatbot to Azure and connect to channels
+1. [You have to set up the chatbot]()
+2. Deploy the chatbot to Azure and connect to channels
+3. Get the chatbot to understand natural language
+4. Get the information - Advertisement promotions and product promotions
 5. Add channel specific messages
+
+#### Step 1: Creating SG Supermarket Chatbot
+In SG Supermarket Chatbot, we are using Microsoft Bot Framework that allows us to create a universal bot that can be published to the various other platforms rather than just creating a Facebook Messenger Specific chatbot. 
+
+I intend to publish out SG Supermarket Chatbot to multiple channels (in my future implementation), so that people can reach out using their preferred social messaging platform. As such, Microsoft Bot Framework is more suitable to be used instead.
+
+You can read more details on the creation of bot [here] (https://github.com/chialiyun/SGSupermarketChatbot/wiki/1.-Creation-of-Bot).
+
+#### Step 2: Deploy the chatbot to Azure and connect to channels
+
+#### Step 3: Get the chatbot to understand natural language
+#### Step 4: Get the information - Advertisement promotions and product promotions
+#### Step 5: Add channel specific messages
