@@ -8,17 +8,17 @@ Having the different supermarkets available selling the similar products and giv
 
 ### What does it do?
 Through my chatbot - @sgsupermarket
-* user can simply ask for a product to get a list of similar products that are on offer
-* user can also look at the various promotional advertisement from different supermarkets
+* User can simply ask for a product to get a list of similar products that are on offer.
+* User can also look at the various promotional advertisement from different supermarkets.
 
 With this 1 stop solution, users no longer have to go through many different websites.
 
 This solution is in consideration to incorporate the concepts taught during lesson:
-* Introduction to the Digital Medium – using the relatively new digital medium, chatbot
+* Introduction to the Digital Medium – using the relatively new digital medium, chatbot.
 * Internet and Servers – my solution is reliant on internet connectivity and the cloud servers - (Azure Cloud Solution) that host my codes. 
-* Social Media – use of instant messaging platform which is part of the social media
-* Open source and Intellectual Property – using Node JS, an open source language
-* Machine Learning and Artificial Intelligence – using cognitive services for natural language processing to let the user interact with the bot in a more human way
+* Social Media – use of instant messaging platform which is part of the social media.
+* Open source and Intellectual Property – using Node JS, an open source language.
+* Machine Learning and Artificial Intelligence – using cognitive services for natural language processing to let the user interact with the bot in a more human way.
 
 With the idea in mind, I went on to research on the documentation for Microsoft Bot Framework, Language Understanding Intelligent Service (LUIS) and also learn the syntax for NodeJS.
 
@@ -43,7 +43,7 @@ Now, in order to use Azure, every account has to be tied to a mode of payment. I
 
 Having the Azure account on hand, I began to create the `Azure Web Application` to host my codes where I linked  my Github's repository to it.
 
-This provides me with this endpoint (POST) - [Link](https://sgsupermarketbot.azurewebsites.net/api/messages)
+This provides me with this endpoint (POST) - [Link](https://sgsupermarketbot.azurewebsites.net/api/messages).
 
 ## Week 10
 My goal of this week is to put up the connections on Azure as shown in my [`solution architecture diagram`](https://github.com/chialiyun/SGSupermarketChatbot#architecture-diagram).
