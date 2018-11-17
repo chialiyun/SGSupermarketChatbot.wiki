@@ -71,7 +71,7 @@ Not to mention, I am also new to LUIS (Language Understanding Intelligent Servic
 
 Indeed, my solution here is not yet perfect. If I have more time, I hope to be able to increase the participatory affordance by allowing user can send their location and the chatbot will return the promotions available near the user. This way, the end users have more ways to interact with my chatbot and get meaningful information out of it. On top of it, to provide better analysis for our users, instead of just returning all of the related promotional product, I can provide a quick summary on the cheapest items and also based it off the user's preferred products too using Machine Learning.
 
-Researching for other similar solutions, I believe being able to retrieve promotions by product name is my unique selling point as they are only able to show the advertisement promotions. 
+When researching for other similar solutions, I believe being able to retrieve promotions by product name is my unique selling point as most other solutions are only able to show the promotions that the supermarket have on advertisement. 
 
 **Conclusion**
 
