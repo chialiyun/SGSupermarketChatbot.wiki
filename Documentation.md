@@ -10,18 +10,18 @@ Here are the items that you will need to have:
 ### Preparation
 1. Create new project folder and change directory into it.
 ```
-mkdir getbot
-cd getbot
+$ mkdir getbot
+$ cd getbot
 ```
 2. start nodejs project
 ```
- npm init
+ $ npm init
  //You can press enter all the way.
 ```
 3. Install required packages. These are the basic packages to create a simple web service that utilize the Microsoft Bot Framework. For each packages you require, it is necessary to install them using the `npm install` command.
 ```
- npm install --save botbuilder
- npm install --save restify
+ $ npm install --save botbuilder
+ $ npm install --save restify
 ```
 
 ## How to make it?
