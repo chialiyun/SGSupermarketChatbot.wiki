@@ -7,6 +7,24 @@ Here are the items that you will need to have:
 4. Install [Bot Framework Emulator](https://github.com/Microsoft/BotFramework-Emulator/releases/download/v4.0.0-preview.40025/botframework-emulator-setup-4.0.0-preview.40025.exe) - For Local testing of the chatbot before deployment
 5. [Azure Subscription](https://azure.microsoft.com/en-us/free/?ref=microsoft.com&utm_source=microsoft.com&utm_medium=docs&utm_campaign=visualstudio) - Required to publish the chatbot for public usage in the various platform (e.g. embed in webpage, Facebook Messenger, Telegram, Slack, etc.)
 
+### Preparation
+1. Create new project folder and change directory into it.
+```
+mkdir getbot
+cd getbot
+```
+2. start nodejs project
+```
+ npm init
+ //You can press enter all the way.
+```
+3. install required packages
+These are the basic packages...
+```
+ npm install --save botbuilder
+ npm install --save restify
+```
+
 ## How to make it?
 Here are the summary list of steps to the creation of SG Supermarket Chatbot. 
 In each step, you will be shown a brief description on the step and you will be given the link to look at the details.
