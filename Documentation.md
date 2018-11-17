@@ -18,7 +18,7 @@ cd getbot
  npm init
  //You can press enter all the way.
 ```
-3. Install required packages. These are the basic packages to create a simple web service that utilize the Microsoft Bot Framework. For each packages you require, it is necessary to install them using the `npm install` command
+3. Install required packages. These are the basic packages to create a simple web service that utilize the Microsoft Bot Framework. For each packages you require, it is necessary to install them using the `npm install` command.
 ```
  npm install --save botbuilder
  npm install --save restify
