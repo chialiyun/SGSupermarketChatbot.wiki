@@ -1,7 +1,7 @@
 # Welcome to the SGSupermarketChatbot wiki!
 
 ## What is SG Supermarket Chatbot <img src="https://github.com/chialiyun/SGSupermarketChatbot/blob/master/image/Logo.png" alt="SG Supermarket" width="50" height="50">?
-SG Supermarket bot allows users to easily access SG Supermarket promotions.
+SG Supermarket Chatbot allows users to easily access SG Supermarket promotions.
 
 ## Table of Content
 * [Home](https://github.com/chialiyun/SGSupermarketChatbot/wiki)
