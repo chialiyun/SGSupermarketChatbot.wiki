@@ -16,5 +16,4 @@
   * [Weekly Process](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Process-of-Making-it#week-7)
   * [Why did I make it?](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Process-of-Making-it#why-did-i-make-it)
   * [What does it do?](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Process-of-Making-it#what-does-it-do)
-  * [How it works?](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Process-of-Making-it#how-it-works)
 * [Reflection](https://github.com/chialiyun/SGSupermarketChatbot/wiki/Critical-Reflection)
