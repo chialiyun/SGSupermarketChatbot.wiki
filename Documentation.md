@@ -20,8 +20,8 @@ $ npm init
 ```
 3. Install required packages. These are the basic packages to create a simple web service that utilize the Microsoft Bot Framework. For each packages you require, it is necessary to install them using the `npm install` command.
 ```
-$ npm install --save botbuilder
-$ npm install --save restify
+$ npm install --save botbuilder       // For Microsoft Bot Framework's SDK
+$ npm install --save restify          // For Web Service
 ```
 
 ## How to make it?
